@@ -1,0 +1,7 @@
+{
+  "require": ["coffeescript/register", "should"],
+  "spec": "test/**/*.coffee",
+  "reporter": "spec",
+  "ui": "bdd",
+  "timeout": 1000
+}
